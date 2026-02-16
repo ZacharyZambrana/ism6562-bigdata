@@ -1,2 +1,2 @@
 # ism6562-bigdata
-Repo for Big Data Class at USF
+Repository for ISM 6562 - Big Data for Business Applications at USF
